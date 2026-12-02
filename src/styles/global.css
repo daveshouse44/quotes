@@ -3,6 +3,7 @@
 @import url('https://fonts.cdnfonts.com/css/blade-runner-movie-font');   
 @import url('https://fonts.cdnfonts.com/css/gill-sans-nova-cond-ultra-bold');
 @import url('https://fonts.cdnfonts.com/css/calvin-and-hobbes');
+@import url('https://fonts.cdnfonts.com/css/rudelsberg');
 @import "tailwindcss";
 
 @theme {
@@ -10,4 +11,5 @@
     --font-blade-runner: 'Blade Runner Movie Font', sans-serif;
     --font-gill-sans: 'Gill Sans Nova Cond Ultra Bold', sans-serif;
     --font-calvin-and-hobbes: 'Calvin and Hobbes', sans-serif;
+    --font-rudelsberg: 'Rudelsberg', sans-serif;
 }
